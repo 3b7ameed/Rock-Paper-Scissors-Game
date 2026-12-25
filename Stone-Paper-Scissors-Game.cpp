@@ -28,7 +28,7 @@ struct stGameResults
 {
 	short GameRounds = 0;
 	short Player1WinTimes = 0;
-	short ComputerWimTimes = 0;
+	short ComputerWinTimes = 0;
 	short DrawTimes = 0;
 	enWinner GameWinner;
 	string WinnerName = "";
@@ -158,7 +158,7 @@ stGameResults FillGameResult(short HowManyRounds, short Player1WinTimes, short C
 
 	GameResults.GameRounds = HowManyRounds;
 	GameResults.Player1WinTimes = Player1WinTimes;
-	GameResults.ComputerWimTimes = ComputerWinTimes;
+	GameResults.ComputerWinTimes = ComputerWinTimes;
 	GameResults.DrawTimes = DrawTimes;
 	GameResults.GameWinner = WhoWontheGame(Player1WinTimes, ComputerWinTimes);
 	GameResults.WinnerName = WinnerName(GameResults.GameWinner);
@@ -203,7 +203,7 @@ void ShowFinalGameResult(stGameResults GameResults)
 	cout << "\n" << Tabs(2) << "-------- [ Game Results ] --------";
 	cout << "\n" << Tabs(2) << "Game Rounds       : " << GameResults.GameRounds;
 	cout << "\n" << Tabs(2) << "Player 1 Won Times: " << GameResults.Player1WinTimes;
-	cout << "\n" << Tabs(2) << "Computer Won Times: " << GameResults.ComputerWimTimes;
+	cout << "\n" << Tabs(2) << "Computer Won Times: " << GameResults.ComputerWinTimes;
 	cout << "\n" << Tabs(2) << "Draw Times        : " << GameResults.DrawTimes;
 	cout << "\n" << Tabs(2) << "Final winner      : [" << GameResults.WinnerName << "]";
 	cout << "\n" << Tabs(2) << "----------------------------------" << endl;
